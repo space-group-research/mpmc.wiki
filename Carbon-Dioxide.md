@@ -8,7 +8,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | Site Name | r (Å) | Mass (AMU) | LJ Epsilon (K) | LJ Sigma (Å) | Charge (e) | Static Polarizability (Å<sup>3</sup>) |
 
-| **CO<sub>2</sub>-PHASTq`*`** | | | | | | |
+| **CO<sub>2</sub>-PHASTq*** | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- |
 | Site Name | r (Å) | Mass (AMU) | LJ Epsilon (K) | LJ Sigma (Å) | Charge (e) | Static Polarizability (Å<sup>3</sup>) |
 
@@ -19,7 +19,7 @@
 | COE | 1.162 | 15.9994 | 0 | 0 | -0.38553 | 0 |
 | CON | 1.091 | 0 | 76.76607 | 2.94473 | 0 | 0 |
 
-| **CO<sub>2</sub>-PHAST`*`** | | | | | | |
+| **CO<sub>2</sub>-PHAST*** | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- |
 | Site Name | r (Å) | Mass (AMU) | LJ Epsilon (K) | LJ Sigma (Å) | Charge (e) | Static Polarizability (Å<sup>3</sup>) |
 | COG | 0 | 12.0107 | 19.61757 | 3.03366 | 0.77134 | 1.22810 |

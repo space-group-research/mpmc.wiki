@@ -40,8 +40,8 @@
 | ` waldmanhagler [on|off] ` | Use Waldman-Hagler mixing rules for Lennard-Jones RD rather than the default (Lorentz-Berthelot). **(default = off)** |
 | ` halgren_mixing [on|off] ` | Use Halgren mixing rules for Lennard-Jones RD rather than the default (Lorentz-Berthelot). **(default = off)** |
 | ` c6_mixing [on|off] ` | Use the known C6 mixing rule to calculate the Lennard-Jones epsilon. The Lennard-Jones sigma is calculated using arithmetic mean. **(default = off)** |
-| ` cdvdw_9th_repulsion [on|off] ` | Use 9th power mixing rule (rep\_ij = (rep\_ii<sup>(1/9)+rep_jj</sup>(1/9))^9) for repulsion interactions (used in conjunction with coupled-dipole vdW) **(default = off)** |
-| ` cdvdw_sig_rep [on|off] ` | Calculate repulsion using 3/2`*`hbar`*`w\_i`*`w\_j`*`alpha\_i`*`alpha\_j/(w\_i+w\_j)`*`sig6 with WH mixing for sigma) (used in conjunction with coupled-dipole vdW) **(default = off)** |
+| ` cdvdw_9th_repulsion [on|off] ` | Use 9th power mixing rule (rep\_ij = (rep\_ii\^(1/9)+rep_jj\^(1/9))^9) for repulsion interactions (used in conjunction with coupled-dipole vdW) **(default = off)** |
+| ` cdvdw_sig_rep [on|off] ` | Calculate repulsion using 3/2\*hbar\*w\_i\*w\_j\*alpha\_i\*alpha\_j/(w\_i+w\_j)\*sig6 with WH mixing for sigma) (used in conjunction with coupled-dipole vdW) **(default = off)** |
 | ` cdvdw_exp_rep [on|off] ` | Uses exponential repulsion sigma\*exp(-r/2epsilon), using some mixing rule I found somewhere -- see source code. **(default = off)** |
 
 
@@ -87,7 +87,7 @@
 
 | **Command** | **Description** |
 |:------------|:----------------|
-| ` disp_expansion [on|off] ` | Activates a RD potential similar to the Tang-Toennies potential. E\_rd = -C6/r`^`6-C8/r`^`8-C10/r`^`10+315.775`*`exp(-epsilon`*`(r-sigma)). **(default = off)** |
+| ` disp_expansion [on|off] ` | Activates a RD potential similar to the Tang-Toennies potential. E\_rd = -C6/r\^6-C8/r\^8-C10/r\^10+315.775\*exp(-epsilon\*(r-sigma)). **(default = off)** |
 | ` damp_dispersion [on|off] ` | Damps the dispersion interaction according to Tang and Toennies's incomplete gamma functions. **(default = off)** |
 | ` extrapolate_disp_coeffs [on|off] ` | Extrapolates C10 from C6 and C8. **(default = off)** |
 | ` schmidt_ff [on|off] ` | Activates JR Schmidt's mixing rule for the slope parameter (epsilon) of the repulsion. **(default = off)** |

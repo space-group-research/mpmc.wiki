@@ -1,6 +1,6 @@
 | **Command** | **Description** |
 |:------------|:----------------|
-| ` long_output [on|off] ` | Prints additional sigfigs for atom xyz info in output pqr's. **(default = off, unless box has a dimension > 200 \AA)** |
+| ` long_output [on|off] ` | Prints additional sigfigs for atom xyz info in output pqr's. **(default = off, unless box has a dimension > 200 Å)** |
 | ` pop_histogram [on|off] ` | Turns on population histogram. **(default = off)** |
 | ` pop_hist_resolution [double] ` | Specifies resolution of the popular histogram. |
 | ` read_pqr_box [on|off] ` | Reads simulation box dimensions from pqr input file. **(default = off)** |

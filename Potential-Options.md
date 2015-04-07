@@ -35,8 +35,9 @@
 
 
 ## Mixing Rules ##
+| **Command** | **Description** |
+|:------------|:----------------|
 | ` waldmanhagler [on|off] ` | Use Waldman-Hagler mixing rules for Lennard-Jones RD rather than the default (Lorentz-Berthelot). **(default = off)** |
-|:---------------------------|:----------------------------------------------------------------------------------------------------------------------|
 | ` halgren_mixing [on|off] ` | Use Halgren mixing rules for Lennard-Jones RD rather than the default (Lorentz-Berthelot). **(default = off)** |
 | ` c6_mixing [on|off] ` | Use the known C6 mixing rule to calculate the Lennard-Jones epsilon. The Lennard-Jones sigma is calculated using arithmetic mean. **(default = off)** |
 | ` cdvdw_9th_repulsion [on|off] ` | Use 9th power mixing rule (rep\_ij = (rep\_ii<sup>(1/9)+rep_jj</sup>(1/9))^9) for repulsion interactions (used in conjunction with coupled-dipole vdW) **(default = off)** |

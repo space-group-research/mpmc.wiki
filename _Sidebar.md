@@ -34,7 +34,7 @@
 
 [Hydrogen](https://github.com/mpmccode/mpmc/wiki/Hydrogen)
 
-[Methane]()
+[Methane](https://github.com/mpmccode/mpmc/wiki/Methane)
 
 [Carbon Dioxide]()
 

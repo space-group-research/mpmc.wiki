@@ -37,6 +37,9 @@ MPMC can be updated with the following command.
 ```
 git pull
 ```
+#### Wiki Link
+
+https://github.com/mpmccode/mpmc/wiki
 
 ## Publications
 

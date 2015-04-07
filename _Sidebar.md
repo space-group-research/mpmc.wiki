@@ -1,3 +1,7 @@
+## Home
+
+[Home](https://github.com/mpmccode/mpmc/wiki)
+
 ## Commands
 
 [Main / Ensembles](https://github.com/mpmccode/mpmc/wiki/Main-Commands)

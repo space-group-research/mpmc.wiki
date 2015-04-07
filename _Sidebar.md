@@ -32,7 +32,7 @@
 
 ## Models
 
-[Hydrogen]()
+[Hydrogen](https://github.com/mpmccode/mpmc/wiki/Hydrogen)
 
 [Methane]()
 

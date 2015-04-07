@@ -1,0 +1,102 @@
+| **Command** | **Description** |
+|:------------|:----------------|
+| ` cavity_autoreject [on|off] ` | Automatically rejects any monte carlo move which would put two LJ sites (not on the same molecule) that are too close. **(default = off)** |
+| ` cavity_autoreject_absolute ` | Like cavity\_autoreject, but applies to non-LJ sites as well. **(default = off)** |
+| ` cavity_autoreject_scale [double] ` | Sets threshold (distance) for triggering cavity\_autoreject. |
+| ` cavity_autoreject_repulsion [double] ` | Automatically rejects any monte carlo move where the repulsive energy is greater than the value input. Currently only works in combination with disp\_expansion. **(default = off)** |
+| ` cdvdw [on|off|evects|comp] ` | Turns on coupled-dipole method van der Waals. Evects prints eigenvectors and comp prints a comparision to a two-body decomposition. Also activated polarization. **(default = off)** |
+| ` dreiding [on|off] ` | Dreiding potential. **(default = off)** |
+| ` feynman_hibbs [on|off] ` | Turns on Feynman-Hibbs quantum corrections. **(default = off)** |
+| ` feynman_hibbs_order [2|4] ` | Specifies highest-order Feynman-Hibbs terms to use. |
+| `vdw_fh_2be [on|off] ` | Uses two-body expansion for calculation of Feynman Hibbs in coupled-dipole vdW calculations. **(default = off)** |
+| ` pbc_cutoff [double] ` | Override the default cutoff distance for interactions. (Half the shortest simulation box dimension.) |
+| ` polarization [on|off] ` | Turns on Thole-Applequist polarization. **(default = off)** |
+| ` polarvdw [on|off|evects|comp] ` | Turns on coupled-dipole method van der Waals. Evects prints eigenvectors and comp prints a comparision to a two-body decomposition. Also activated polarization. **(default = off)** |
+| ` scale_charge [double] ` | Scales the charges on all frozen atoms. |
+| ` sg [on|off] ` | Silvera-Goldman potential. **(default = off)** |
+
+
+## SPECTRE Options ##
+
+| **Command** | **Description** |
+|:------------|:----------------|
+| ` spectre [on|off] ` | **(default = off)** |
+| ` spectre_max_charge [double] ` |  |
+| ` spectre_max_target [double] ` |  |
+
+
+## RD Options ##
+
+| **Command** | **Description** |
+|:------------|:----------------|
+| ` cavity_autoreject ` | see "POTENTIAL OPTIONS" |
+| ` rd_lrc [on|off] ` | Turns on long-range corrections to repulsion/dispersion energies via integration from r\_cutoff to infinity. **(default = ON)** |
+| ` rd_only ` | Only calculate repulsion/dispersion energies. (excludes coupled dipole vdW) |
+
+
+## Mixing Rules ##
+| ` waldmanhagler [on|off] ` | Use Waldman-Hagler mixing rules for Lennard-Jones RD rather than the default (Lorentz-Berthelot). **(default = off)** |
+|:---------------------------|:----------------------------------------------------------------------------------------------------------------------|
+| ` halgren_mixing [on|off] ` | Use Halgren mixing rules for Lennard-Jones RD rather than the default (Lorentz-Berthelot). **(default = off)** |
+| ` c6_mixing [on|off] ` | Use the known C6 mixing rule to calculate the Lennard-Jones epsilon. The Lennard-Jones sigma is calculated using arithmetic mean. **(default = off)** |
+| ` cdvdw_9th_repulsion [on|off] ` | Use 9th power mixing rule (rep\_ij = (rep\_ii<sup>(1/9)+rep_jj</sup>(1/9))^9) for repulsion interactions (used in conjunction with coupled-dipole vdW) **(default = off)** |
+| ` cdvdw_sig_rep [on|off] ` | Calculate repulsion using 3/2`*`hbar`*`w\_i`*`w\_j`*`alpha\_i`*`alpha\_j/(w\_i+w\_j)`*`sig6 with WH mixing for sigma) (used in conjunction with coupled-dipole vdW) **(default = off)** |
+| ` cdvdw_exp_rep [on|off] ` | Uses exponential repulsion sigma\*exp(-r/2epsilon), using some mixing rule I found somewhere -- see source code. **(default = off)** |
+
+
+## Ewald/Wolf Summation Options ##
+
+| **Command** | **Description** |
+|:------------|:----------------|
+| ` wolf [on|off] ` | Calculates permanent electrostatics via wolf method. **(default = off)** |
+| ` polar_ewald_full [on|off] ` | Full ewald polarization (induced and static) for periodic systems. (used in conjunction to polarization/polarvdw). **(default = off)** |
+| ` polar_ewald [on|off] ` | Partial ewald polarization (static-only) for periodic systems. (used in conjunction to polarization/polarvdw). **(default = off)** |
+| ` polar_ewald_alpha [int] ` | Sets alpha/damping parameter for polar ewald calculation. |
+| ` polar_wolf_full [on|off] ` | Full wolf polarization (induced and static) for periodic systems. (used in conjunction to polarization/polarvdw). **(default = off)** |
+| ` polar_wolf [on|off] ` | Partial wolf polarization (static-only) for periodic systems. (used in conjunction to polarization/polarvdw). **(default = off)** |
+| ` polar_wolf_damp [int] ` | Sets alpha/damping parameter for polar wolf calculation. |
+| ` polar_wolf_alpha [int] ` | Same as polar\_wolf\_damp. |
+| ` polar_wolf_lookup [on|off] ` | Uses a lookup table for calculation of erfc's in wolf calculation. Grid size probably needs to be tweaked in the source. **(default = off)** |
+| ` ewald_alpha [double] ` | Overrides default alpha for ewald and wolf permanent electrostatics and polar\_ewald. **(default = 3.5/pbc\_cutoff)** |
+| ` ewald_kmax [int] ` | Sets the maximum k-vectors to include in ewald sums for permanent electrostatics and polarization. **(default = 7)** |
+
+## Polarization Options ##
+
+| **Command** | **Description** |
+|:------------|:----------------|
+| ` polar_damp_type [off|none|linear|exponential] ` | Type of polarization damping. off=none |
+| ` polar_damp [double] ` | Polarization exponential damping constant (to avoid polarization catastrophe). |
+| ` polar_ewald [on|off] ` | Calculate induced polarization via ewald summation. **(default = off)** |
+| ` polarizability_tensor [on|off] ` | Prints the molecular polarizability tensor for the system. **(default = off)** |
+| ` polar_zodid [on|off] ` | Calculates polarization energy via zeroth-order iteration. **(default = off)** |
+| ` polar_iterative [on|off] ` | Full iterative method for calculation polarization energy. **(default = off)** |
+| ` polar_palmo [on|off] ` | Iterative polar correction due to Kim Palmo. **(default = off)** |
+| ` polar_gs [on|off] ` | Gauss-Seidel smoothing for iterative polarization. **(default = off)** |
+| ` polar_gs_ranked [on|off] ` | Ranked Gauss-Seidel smoothing for iterative polarization. **(default = off)** |
+| ` polar_sor [on|off] ` | (Linear??) polarization overrelaxation. **(default = off)** |
+| ` polar_esor [on|off] ` | Exponential polarization overrelaxation. **(default = off)** |
+| ` polar_gamma [double] ` | Polarization overrelaxation constant. |
+| ` polar_precision [double] ` | Terminate polarization iterative solver when all dipole fluctations are within this tolerance. |
+| ` polar_max_iter [int] ` | Terminate polarization iterative solver after a fixed number of iterations. |
+| ` polar_self [on|off] ` | Include molecular self-induction. **(default = off)** |
+| ` polar_rrms [on|off] ` | Calcuate root-mean-square fluctuation in dipoles elements during iterative solution. **(default = off)** |
+
+
+## Disp Expansion Options ##
+
+| **Command** | **Description** |
+|:------------|:----------------|
+| ` disp_expansion [on|off] ` | Activates a RD potential similar to the Tang-Toennies potential. E\_rd = -C6/r`^`6-C8/r`^`8-C10/r`^`10+315.775`*`exp(-epsilon`*`(r-sigma)). **(default = off)** |
+| ` damp_dispersion [on|off] ` | Damps the dispersion interaction according to Tang and Toennies's incomplete gamma functions. **(default = off)** |
+| ` extrapolate_disp_coeffs [on|off] ` | Extrapolates C10 from C6 and C8. **(default = off)** |
+| ` schmidt_ff [on|off] ` | Activates JR Schmidt's mixing rule for the slope parameter (epsilon) of the repulsion. **(default = off)** |
+
+
+## Anharmonic Bond Potential ##
+
+| **Command** | **Description** |
+|:------------|:----------------|
+| ` rd_anharmonic [on|off] ` | ??? Turns on 1D bonded RD potential or something? **(default = off)** |
+| ` rd_anharmonic_k [double] ` | Harmonic term (order 2). |
+| ` rd_anharmonic_g [double] ` | Anharmonic term (order 4). |
+| ` feynman_kleinert [on|off] ` | ???Iterative Feynman-Kleinert correction for anharmonic bond potential. **(default = off)** |

@@ -1,5 +1,3 @@
-# Tempering/Annealing Options #
-
 | **Command** | **Description** |
 |:------------|:----------------|
 | ` parallel_tempering [on|off] ` | Turns on parallel tempering for Monte Carlo simulations. **(default = off)** |

@@ -6,7 +6,7 @@
 | ` numsteps [double] `                    | Total number of steps (moves) for Monte Carlo simulations.                                      |
 | ` corrtime [double] `                    | Sets the correlation time in steps. Each corrtime averages and trajectory outputs are produced. |
 | `temperature [double]` | Sets the initial temperature |
-| `pressure [double]` | Sets the initial pressure for NPT and [[uVT](uVT.md)] simulations. In uVT the pressure is converted to a fugacity via fugacity function or assuming ideal gas limit (P==f) |
+| `pressure [double]` | Sets the initial pressure for NPT and uVT simulations. In uVT the pressure is converted to a fugacity via fugacity function or assuming ideal gas limit (P==f) |
 
 
 ## Choosing specific ensembles ##

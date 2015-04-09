@@ -1,3 +1,5 @@
+Options for fitting against arbitrary configurations versus the default behavior of fitting against a small set of orientations, while only varying their separation distance.
+
 | **Command**                                                                            | **Description**                                                                                                     |
 |:---------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------|
 | ` surf_virial [on|off] `                                                       | Perform calculation of second virial coefficient. **(default = off)**                                          |

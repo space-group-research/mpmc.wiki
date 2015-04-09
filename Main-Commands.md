@@ -8,6 +8,18 @@
 | `temperature [double]` | Sets the initial temperature |
 | `pressure [double]` | Sets the initial pressure for NPT and uVT simulations. In uVT the pressure is converted to a fugacity via fugacity function or assuming ideal gas limit (P==f) |
 
+## Monte Carlo Options ##
+
+| **Command** | **Description** |
+|:------------|:----------------|
+| ` move_factor [double] ` | Scale factor for translational moves in a fraction of the simulation box. **(default = 1.0)** |
+| ` rot_factor [double] ` | Scale factor for rotational moves in a fraction of a complete rotation. **(default = 1.0)** |
+| ` insert_probability [double] ` | In a uVT simulation, the probability to randomly choose an insert or delete move. **(default = 0.0)** |
+| ` volume_probability [double] ` | In a NPT simulation, the probability to randomly choose a volume change move. **(default = 0.0)** |
+| ` volume_change_factor [double] ` | In a NPT simulation, the scale factor for the change of cell parameters in a fraction of the current cell parameters. **(default = 0.25)** |
+| ` adiabatic_probability [double] ` | ??? **(default = 0.0)** |
+| ` spinflip_probability [double] ` | ??? **(default = 0.0)** |
+| ` gwp_probability [double] ` | ??? **(default = 0.0)** |
 
 ## Choosing specific ensembles ##
 ` ensemble [ENSEMBLE] `

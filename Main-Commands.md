@@ -20,3 +20,10 @@
 | ` surf_fit `     | Perform surface fitting via simulated annealing over parameter space               |
 | ` total_energy ` | Calculate the single-point energy for a given system                               |
 | ` replay `       | Recalculate observables over a set of configurations read from an input trajectory |
+
+## NVE Options ##
+
+| **Command**            | **Description**                          |
+|:-----------------------|:-----------------------------------------|
+| ` total_energy ` | Sets total energy for NVE Monte Carlo. |
+

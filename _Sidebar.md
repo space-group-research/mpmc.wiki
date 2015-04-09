@@ -18,8 +18,6 @@
 
 [Annealing / Tempering](https://github.com/mpmccode/mpmc/wiki/Tempering-Annealing-Options)
 
-[Misc](https://github.com/mpmccode/mpmc/wiki/Miscellaneous-Options)
-
 [External Tools](https://github.com/mpmccode/mpmc/wiki/External-Tools)
 
 ## Models

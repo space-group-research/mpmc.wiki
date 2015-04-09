@@ -12,8 +12,6 @@
 
 [Surface Fitting](https://github.com/mpmccode/mpmc/wiki/Surface-Fit-Options)
 
-[Simulation Details](https://github.com/mpmccode/mpmc/wiki/Simulation-Details)
-
 [Input / Output](https://github.com/mpmccode/mpmc/wiki/Input-Output-Options)
 
 [Potential options](https://github.com/mpmccode/mpmc/wiki/Potential-Options)

@@ -24,7 +24,7 @@
 ## Choosing specific ensembles ##
 ` ensemble [ENSEMBLE] `
 
-| **Command**            | **Description**                                                                      |
+| **Ensemble**            | **Description**                                                                      |
 |:-----------------------|:-------------------------------------------------------------------------------------|
 | ` npt `          | Monte Carlo simulation in the isobaric-isothermal ensemble                         |
 | ` nve `          | Monte Carlo simulation in the micro-canonical ensemble                             |

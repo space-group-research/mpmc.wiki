@@ -6,12 +6,6 @@
 
 [Main / Ensembles](https://github.com/mpmccode/mpmc/wiki/Main-Commands)
 
-[NVE options](https://github.com/mpmccode/mpmc/wiki/NVE-Options)
-
-[uVT options](https://github.com/mpmccode/mpmc/wiki/uVT-Options)
-
-[Replay options](https://github.com/mpmccode/mpmc/wiki/Replay-Options)
-
 [Quantum Rotation](https://github.com/mpmccode/mpmc/wiki/Quantum-Rotation-Options)
 
 [Surface Options](https://github.com/mpmccode/mpmc/wiki/Surf-Options)

@@ -1,5 +1,6 @@
 | **Command** | **Description** |
 |:------------|:----------------|
+| ` parallel_restarts [on|off] ` | Forces each MPMC thread to restart from its own pqr_restart file. **(default = off)** |
 | ` long_output [on|off] ` | Prints additional sigfigs for atom xyz info in output pqr's. **(default = off, unless box has a dimension > 200 Å)** |
 | ` pop_histogram [on|off] ` | Turns on population histogram. **(default = off)** |
 | ` pop_hist_resolution [double] ` | Specifies resolution of the popular histogram. |

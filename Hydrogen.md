@@ -45,7 +45,7 @@
 | H2E | 0.371 | 1.008 | 0.50400 | 0.36137 | 0 | 0.478 |
 | H2N | 0.462 | 0 | 0 | 0 | 3354000 | 0 |
 
-| Darkrim-Levesque (DL) | | | | | | |
+| **[Darkrim-Levesque (DL)](https://github.com/mpmccode/mpmc/wiki/DL)** | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- |
 | Site Name | r (Å) | Mass (AMU) | LJ Epsilon (K) | LJ Sigma (Å) | Charge (e) | Static Polarizability (Å<sup>3</sup>) |
 | H2G | 0 | 0 | 36.70000 | 2.95800 | -0.93600 | 0 |

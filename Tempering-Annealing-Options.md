@@ -6,3 +6,4 @@
 | ` simulated_annealing [on|off] ` | Turns on simulated annealing for MC simulations. **(default = off)** |
 | ` simulated_annealing_schedule [double] ` | (Exponential) decay constant for the temperature in a simulated annealing MC simulation. |
 | ` simulated_annealing_target [double] ` | Target temperature in a simulated annealing MC simulation. |
+| ` simulated_annealing_linear [on|off] ` |  Sets a linear ramp throughout the entire simulation instead of exponential decay. |

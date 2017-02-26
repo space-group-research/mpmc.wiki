@@ -69,6 +69,7 @@
 | `basis1 [double] [double] [double]` | Specifies the basis vector's x-, y- and z- components |
 | `basis2 [double] [double] [double]` | Specifies the basis vector's x-, y- and z- components |
 | `basis3 [double] [double] [double]` | Specifies the basis vector's x-, y- and z- components |
+| `carbasis [double] [double] [double] [double] [double] [double]` | Specifies the .car style a,b,c,alpha,beta,gamma of the unit-cell |
 
 ## Miscellaneous Options ##
 

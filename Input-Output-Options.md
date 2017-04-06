@@ -1,11 +1,11 @@
 | **Command** | **Description** |
 |:------------|:----------------|
-| ` parallel_restarts [on|off] ` | Forces each MPMC thread to restart from its own pqr_restart file. **(default = off)** |
-| ` long_output [on|off] ` | Prints additional sigfigs for atom xyz info in output pqr's. **(default = off, unless box has a dimension >= 100 Å)** |
-| ` pop_histogram [on|off] ` | Turns on population histogram. **(default = off)** |
+| ` parallel_restarts [on\|off] ` | Forces each MPMC thread to restart from its own pqr_restart file. **(default = off)** |
+| ` long_output [on\|off] ` | Prints additional sigfigs for atom xyz info in output pqr's. **(default = off, unless box has a dimension >= 100 Å)** |
+| ` pop_histogram [on\|off] ` | Turns on population histogram. **(default = off)** |
 | ` pop_hist_resolution [double] ` | Specifies resolution of the popular histogram. |
-| ` read_pqr_box [on|off] ` | Reads simulation box dimensions from pqr input file. **(default = off)** |
-| ` wrapall [on|off] ` | Wraps atoms back into the simulation box on output. **(default = on)** |
+| ` read_pqr_box [on\|off] ` | Reads simulation box dimensions from pqr input file. **(default = off)** |
+| ` wrapall [on\|off] ` | Wraps atoms back into the simulation box on output. **(default = on)** |
 | ` job_name [string] ` | Name of the job. Used to auto-generate output filenames. |
 | ` pqr_input [file] ` | Specifies input pqr file. |
 | ` pqr_output [file] ` | Specifies filename for writing final output pqr file(s). Clobbers existing file(s). |

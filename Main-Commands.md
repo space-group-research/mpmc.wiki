@@ -1,6 +1,6 @@
 | **Command**                                    | **Description**                                                                                   |
 |:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|
-| ` cuda [on|off] `                        | Turns on/off nVIDIA CUDA **(default = off)**                                                      |
+| ` cuda [on\|off] `                        | Turns on/off nVIDIA CUDA **(default = off)**                                                      |
 | ` preset_seeds [int] [int] [int] [int] ` | Initialize the random number generator using the specified seed values.                         |
 | ` seed `                                 | **DEPRECATED**                                                                                    |
 | ` numsteps [double] `                    | Total number of steps (moves) for Monte Carlo simulations.                                      |

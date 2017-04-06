@@ -1,26 +1,26 @@
 | **Command** | **Description** |
 |:------------|:----------------|
-| ` cavity_autoreject [on|off] ` | Automatically rejects any monte carlo move which would put two LJ sites (not on the same molecule) that are too close. **(default = off)** |
+| ` cavity_autoreject [on\|off] ` | Automatically rejects any monte carlo move which would put two LJ sites (not on the same molecule) that are too close. **(default = off)** |
 | ` cavity_autoreject_absolute ` | Like cavity\_autoreject, but applies to non-LJ sites as well. **(default = off)** |
 | ` cavity_autoreject_scale [double] ` | Sets threshold (distance) for triggering cavity\_autoreject. |
 | ` cavity_autoreject_repulsion [double] ` | Automatically rejects any monte carlo move where the repulsive energy is greater than the value input. Currently only works in combination with disp\_expansion. **(default = off)** |
-| ` cdvdw [on|off|evects|comp] ` | Turns on coupled-dipole method van der Waals. Evects prints eigenvectors and comp prints a comparision to a two-body decomposition. Also activated polarization. **(default = off)** |
-| ` dreiding [on|off] ` | Dreiding potential. **(default = off)** |
-| ` feynman_hibbs [on|off] ` | Turns on Feynman-Hibbs quantum corrections. **(default = off)** |
-| ` feynman_hibbs_order [2|4] ` | Specifies highest-order Feynman-Hibbs terms to use. |
-| `vdw_fh_2be [on|off] ` | Uses two-body expansion for calculation of Feynman Hibbs in coupled-dipole vdW calculations. **(default = off)** |
+| ` cdvdw [on\|off\|evects\|comp] ` | Turns on coupled-dipole method van der Waals. Evects prints eigenvectors and comp prints a comparision to a two-body decomposition. Also activated polarization. **(default = off)** |
+| ` dreiding [on\|off] ` | Dreiding potential. **(default = off)** |
+| ` feynman_hibbs [on\|off] ` | Turns on Feynman-Hibbs quantum corrections. **(default = off)** |
+| ` feynman_hibbs_order [2\|4] ` | Specifies highest-order Feynman-Hibbs terms to use. |
+| `vdw_fh_2be [on\|off] ` | Uses two-body expansion for calculation of Feynman Hibbs in coupled-dipole vdW calculations. **(default = off)** |
 | ` pbc_cutoff [double] ` | Override the default cutoff distance for interactions. (Half the shortest simulation box dimension.) |
-| ` polarization [on|off] ` | Turns on Thole-Applequist polarization. **(default = off)** |
-| ` polarvdw [on|off|evects|comp] ` | Turns on coupled-dipole method van der Waals. Evects prints eigenvectors and comp prints a comparision to a two-body decomposition. Also activated polarization. **(default = off)** |
+| ` polarization [on\|off] ` | Turns on Thole-Applequist polarization. **(default = off)** |
+| ` polarvdw [on\|off\|evects\|comp] ` | Turns on coupled-dipole method van der Waals. Evects prints eigenvectors and comp prints a comparision to a two-body decomposition. Also activated polarization. **(default = off)** |
 | ` scale_charge [double] ` | Scales the charges on all frozen atoms. |
-| ` sg [on|off] ` | Silvera-Goldman potential. **(default = off)** |
+| ` sg [on\|off] ` | Silvera-Goldman potential. **(default = off)** |
 
 
 ## SPECTRE Options ##
 
 | **Command** | **Description** |
 |:------------|:----------------|
-| ` spectre [on|off] ` | **(default = off)** |
+| ` spectre [on\|off] ` | **(default = off)** |
 | ` spectre_max_charge [double] ` |  |
 | ` spectre_max_target [double] ` |  |
 

@@ -2,7 +2,6 @@
 |:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|
 | ` cuda [on\|off] `                        | Turns on/off nVIDIA CUDA **(default = off)**                                                      |
 | ` preset_seeds [int] [int] [int] [int] ` | Initialize the random number generator using the specified seed values.                         |
-                                                                                |
 | ` numsteps [double] `                    | Total number of steps (moves) for Monte Carlo simulations.                                      |
 | ` corrtime [double] `                    | Sets the correlation time in steps. Each corrtime averages and trajectory outputs are produced. |
 | `temperature [double]` | Sets the initial temperature |

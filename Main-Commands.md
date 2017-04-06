@@ -46,12 +46,12 @@
 | **Command**                                                    | **Description**                                                                                                                        |
 |:---------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------|
 | ` pressure `                                             | Sets the initial pressure for NPT and [[uVT](uVT.md)] simulations. In uVT the pressure is converted to a fugacity via fugacity function or assuming ideal gas limit (P==f)                                                        |
-| ` h2_fugacity [on|off] `                                 | Used for converting pressure to fugacity of H2 uVT simulations. (Zhou/Shaw/BACK depending on state point) **(default = off)**          |
-| ` co2_fugacity [on|off] `                                | Used for converting pressure to fugacity of CO2 uVT simulations. (Peng-Robinson) **(default = off)**                                   |
-| ` ch4_fugacity [on|off] `                                | Used for converting pressure to fugacity of CH4 uVT simulations. (Peng-Robinson/BACK depending on state point) **(default = off)**     |
-| ` n2_fugacity [on|off] `                                 | Used for converting pressure to fugacity of N2 uVT simulations. (Zhou/Peng-Robinson/BACK depending on state point) **(default = off)** |
+| ` h2_fugacity [on\|off] `                                 | Used for converting pressure to fugacity of H2 uVT simulations. (Zhou/Shaw/BACK depending on state point) **(default = off)**          |
+| ` co2_fugacity [on\|off] `                                | Used for converting pressure to fugacity of CO2 uVT simulations. (Peng-Robinson) **(default = off)**                                   |
+| ` ch4_fugacity [on\|off] `                                | Used for converting pressure to fugacity of CH4 uVT simulations. (Peng-Robinson/BACK depending on state point) **(default = off)**     |
+| ` n2_fugacity [on\|off] `                                 | Used for converting pressure to fugacity of N2 uVT simulations. (Zhou/Peng-Robinson/BACK depending on state point) **(default = off)** |
 | ` user_fugacities [double] ([double]) ([double]) (...) ` | Specifies the fugacities for species in insert\_input. Accepts up to eight arguments. _(Limited by tokens read in input.c)_           |
-| ` cavity_bias [on|off] `                                 | Use cavity bias for insertions in uvt Monte Carlo. **(default = off)**                                                                 |
+| ` cavity_bias [on\|off] `                                 | Use cavity bias for insertions in uvt Monte Carlo. **(default = off)**                                                                 |
 | ` cavity_grid [double] `                                 | ???                                                                                                                                  |
 | ` cavity_radius [double] `                               | ???                                                                                                                                  |
 
@@ -59,7 +59,7 @@
 
 | **Command**                         | **Description**                                                                             |
 |:------------------------------------|:--------------------------------------------------------------------------------------------|
-| ` calc_pressure [on|off] `    | Perform Frenkel pressure calculation over the uvt/nvt input trajectory. **(default = off)** |
+| ` calc_pressure [on\|off] `    | Perform Frenkel pressure calculation over the uvt/nvt input trajectory. **(default = off)** |
 | ` calc_pressure_dv [double] ` | Size of volume moves to perform in the pressure calculation.                              |
 
 ## Basis Vectors ##

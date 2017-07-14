@@ -48,8 +48,8 @@
 | ` n2_fugacity [on\|off] `                                 | Used for converting pressure to fugacity of N2 uVT simulations. (Zhou/Peng-Robinson/BACK depending on state point) **(default = off)** |
 | ` user_fugacities [double] ([double]) ([double]) (...) ` | Specifies the fugacities for species in insert\_input. Accepts up to eight arguments. _(Limited by tokens read in input.c)_           |
 | ` cavity_bias [on\|off] `                                 | Use cavity bias for insertions in uvt Monte Carlo. **(default = off)**                                                                 |
-| ` cavity_grid [int] `                                 | ???                                                                                                                                  |
-| ` cavity_radius [double] `                               | ???                                                                                                                                  |
+| ` cavity_grid [int] `                                 | Number of grid points in each dimension used in cavity_bias                                                                                                                                  |
+| ` cavity_radius [double] `                               | Radius of sphere used to determine if a cavity grid point is unoccupied                                                                                            |
 
 ## Replay Options ##
 

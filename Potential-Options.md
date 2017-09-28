@@ -1,8 +1,7 @@
 | **Command** | **Description** |
 |:------------|:----------------|
-| ` cavity_autoreject [on\|off] ` | Automatically rejects any monte carlo move which would put two LJ sites (not on the same molecule) that are too close. **(default = off)** |
-| ` cavity_autoreject_absolute ` | Like cavity\_autoreject, but applies to non-LJ sites as well. **(default = off)** |
-| ` cavity_autoreject_scale [double] ` | Sets threshold (distance) for triggering cavity\_autoreject. |
+| ` cavity_autoreject_absolute ` | Automatically rejects any monte carlo move which would put two sites (not on the same molecule) that are too close. **(default = off)** |
+| ` cavity_autoreject_scale [double] ` | Sets threshold (distance in Angstroms) for triggering cavity\_autoreject. |
 | ` cavity_autoreject_repulsion [double] ` | Automatically rejects any monte carlo move where the repulsive energy is greater than the value input. Currently only works in combination with disp\_expansion. **(default = off)** |
 | ` cdvdw [on\|off\|evects\|comp] ` | Turns on coupled-dipole method van der Waals. Evects prints eigenvectors and comp prints a comparision to a two-body decomposition. Also activated polarization. **(default = off)** |
 | ` dreiding [on\|off] ` | Dreiding potential. **(default = off)** |

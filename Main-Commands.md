@@ -41,7 +41,7 @@
 
 | **Command**                                                    | **Description**                                                                                                                        |
 |:---------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------|
-| ` pressure `                                             | Sets the initial pressure for NPT and [[uVT](uVT.md)] simulations. In uVT the pressure is converted to a fugacity via fugacity function or assuming ideal gas limit (P==f)                                                        |
+| ` pressure `                                             | Sets the initial pressure for NPT and uVT simulations. In uVT the pressure is converted to a fugacity via fugacity function or assuming ideal gas limit (P==f)                                                        |
 | ` h2_fugacity [on\|off] `                                 | Used for converting pressure to fugacity of H2 uVT simulations. (Zhou/Shaw/BACK depending on state point) **(default = off)**          |
 | ` co2_fugacity [on\|off] `                                | Used for converting pressure to fugacity of CO2 uVT simulations. (Peng-Robinson) **(default = off)**                                   |
 | ` ch4_fugacity [on\|off] `                                | Used for converting pressure to fugacity of CH4 uVT simulations. (Peng-Robinson/BACK depending on state point) **(default = off)**     |

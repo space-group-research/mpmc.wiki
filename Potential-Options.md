@@ -77,7 +77,7 @@
 | ` polar_esor [on\|off] ` | Exponential polarization overrelaxation. **(default = off)** |
 | ` polar_gamma [double] ` | Polarization overrelaxation constant. |
 | ` polar_precision [double] ` | Terminate polarization iterative solver when all dipole fluctations are within this tolerance. |
-| ` polar_max_iter [int] ` | Terminate polarization iterative solver after a fixed number of iterations. |
+| ` polar_max_iter [int] ` | Terminate polarization iterative solver after a fixed number of iterations.**(default = 10)** |
 | ` polar_self [on\|off] ` | Include molecular self-induction. **(default = off)** |
 | ` polar_rrms [on\|off] ` | Calcuate root-mean-square fluctuation in dipoles elements during iterative solution. **(default = off)** |
 

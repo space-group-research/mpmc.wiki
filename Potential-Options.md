@@ -10,7 +10,7 @@
 | `vdw_fh_2be [on\|off] ` | Uses two-body expansion for calculation of Feynman Hibbs in coupled-dipole vdW calculations. **(default = off)** |
 | ` pbc_cutoff [double] ` | Override the default cutoff distance for interactions. (Half the shortest simulation box dimension.) |
 | ` polarization [on\|off] ` | Turns on Thole-Applequist polarization. **(default = off)** |
-| ` polarvdw [on\|off\|evects\|comp] ` | Turns on coupled-dipole method van der Waals. Evects prints eigenvectors and comp prints a comparision to a two-body decomposition. Also activated polarization. **(default = off)** |
+| ` polarvdw [on\|off\|evects\|comp] ` | Turns on coupled-dipole method van der Waals. Evects prints eigenvectors and comp prints a comparison to a two-body decomposition. Also activated polarization. **(default = off)** |
 | ` scale_charge [double] ` | Scales the charges on all frozen atoms. |
 | ` sg [on\|off] ` | Silvera-Goldman potential. **(default = off)** |
 
@@ -76,10 +76,10 @@
 | ` polar_sor [on\|off] ` | (Linear??) polarization overrelaxation. **(default = off)** |
 | ` polar_esor [on\|off] ` | Exponential polarization overrelaxation. **(default = off)** |
 | ` polar_gamma [double] ` | Polarization overrelaxation constant. |
-| ` polar_precision [double] ` | Terminate polarization iterative solver when all dipole fluctations are within this tolerance. |
-| ` polar_max_iter [int] ` | Terminate polarization iterative solver after a fixed number of iterations.**(default = 10)** |
+| ` polar_precision [double] ` | Terminate polarization iterative solver when all dipole fluctuations are within this tolerance. |
+| ` polar_max_iter [int] ` | Terminate polarization iterative solver after a fixed number of iterations. **(default = 10)** |
 | ` polar_self [on\|off] ` | Include molecular self-induction. **(default = off)** |
-| ` polar_rrms [on\|off] ` | Calcuate root-mean-square fluctuation in dipoles elements during iterative solution. **(default = off)** |
+| ` polar_rrms [on\|off] ` | Calculate root-mean-square fluctuation in dipoles elements during iterative solution. **(default = off)** |
 
 
 ## Disp Expansion Options ##

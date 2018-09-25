@@ -14,6 +14,7 @@
 | `traj_input [file] ` | Specifies input trajectory file for 'ensemble replay'. |
 | ` energy_output [file] ` | Specifies filename for writing observables log. Clobbers existing file(s). |
 | ` energy_output_csv [file] ` | Specifies filename for writing observables log in csv format. Clobbers existing file(s). |
+| ` xyz_output [file] ` | Specifies filename for writing trajectory in xyz format. Clobbers existing file(s). |
 | ` pop_histogram_output [file] ` | Specifies filename for writing popular histogram. Clobbers existing file(s). |
 | ` virial_output [file] ` | Specifies filename for writing virial data. Clobbers existing file(s). |
 | ` dipole_output [file] ` | Specifies filename for writing dipole data. Clobbers existing file(s). |

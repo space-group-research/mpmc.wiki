@@ -82,14 +82,13 @@
 | ` polar_rrms [on\|off] ` | Calculate root-mean-square fluctuation in dipoles elements during iterative solution. **(default = off)** |
 
 
-## Disp Expansion Options ##
+## PHAHST Options ##
 
 | **Command** | **Description** |
 |:------------|:----------------|
-| ` disp_expansion [on\|off] ` | Activates a RD potential similar to the Tang-Toennies potential. E\_rd = -C6/r\^6-C8/r\^8-C10/r\^10+315.775\*exp(-epsilon\*(r-sigma)). **(default = off)** |
-| ` damp_dispersion [on\|off] ` | Damps the dispersion interaction according to Tang and Toennies's incomplete gamma functions. **(default = off)** |
+| ` [phahst\|disp_expansion] [on\|off] ` | Activates a RD potential similar to the Tang-Toennies potential. E\_rd = -C6/r\^6-C8/r\^8-C10/r\^10+596.725194095/epsilon\*exp(-epsilon\*(r-sigma)). **(default = off)** |
+| ` damp_dispersion [on\|off] ` | Damps the dispersion interaction according to Tang and Toennies's incomplete gamma functions. **(default = on)** |
 | ` extrapolate_disp_coeffs [on\|off] ` | Extrapolates C10 from C6 and C8. **(default = off)** |
-| ` schmidt_ff [on\|off] ` | Activates JR Schmidt's mixing rule for the slope parameter (epsilon) of the repulsion. **(default = off)** |
 
 
 ## Anharmonic Bond Potential ##
